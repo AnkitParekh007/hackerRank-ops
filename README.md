@@ -1,11 +1,11 @@
 <h1 align="center">🚀 HackerRank Solutions</h1>
 
 <p align="center">
-  A curated collection of my accepted <strong>HackerRank</strong> solutions, automatically synced to GitHub using my custom-built Chrome extension <strong>CodeHub Sync</strong>.
+  A curated collection of my accepted <strong>HackerRank</strong> solutions, automatically synced to GitHub using the Chrome extension <strong>CodeHub Sync</strong>.
 </p>
 
 <p align="center">
-  <a href="https://www.hackerrank.com/kishan_rai99693">
+  <a href="https://www.hackerrank.com/">
     <img src="https://img.shields.io/badge/Platform-HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" />
   </a>
   <img src="https://img.shields.io/badge/Language-C++-00599C?style=for-the-badge&logo=cplusplus" alt="Language" />
@@ -13,10 +13,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/repo-size/kishanrajput23/HackerRank-Solutions?style=flat-square" alt="Repo Size" />
-  <img src="https://img.shields.io/github/last-commit/kishanrajput23/HackerRank-Solutions?style=flat-square" alt="Last Commit" />
-  <img src="https://img.shields.io/github/stars/kishanrajput23/HackerRank-Solutions?style=flat-square" alt="Stars" />
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=kishanrajput23.HackerRank-Solutions" alt="Visitors" />
+  <img src="https://img.shields.io/github/repo-size/AnkitParekh007/hackerRank-ops?style=flat-square" alt="Repo Size" />
+  <img src="https://img.shields.io/github/last-commit/AnkitParekh007/hackerRank-ops?style=flat-square" alt="Last Commit" />
+  <img src="https://img.shields.io/github/stars/AnkitParekh007/hackerRank-ops?style=flat-square" alt="Stars" />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=AnkitParekh007.hackerRank-ops" alt="Visitors" />
 </p>
 
 <img width="1536" height="1024" alt="HackerRank" src="https://github.com/user-attachments/assets/739c291c-64c9-4361-9ce0-7b99ec724e00" />
@@ -27,7 +27,7 @@
 
 This repository contains my accepted solutions to **HackerRank** coding challenges.
 
-Every solution is **automatically committed** using my Chrome extension **CodeHub Sync**, making this repository a continuously updated archive of my programming practice and problem-solving journey.
+Every solution is **automatically committed** using the Chrome extension **CodeHub Sync**, making this repository a continuously updated archive of my programming practice and problem-solving journey.
 
 ---
 
@@ -119,18 +119,6 @@ No manual uploads required.
 - ✅ Accepted solutions only
 - ✅ Clean folder hierarchy
 - ✅ Continuous updates
-
----
-
-## 🔗 Related Project
-
-This repository is powered by my Chrome extension:
-
-### **CodeHub Sync**
-
-Automatically syncs accepted coding solutions from platforms like **HackerRank**, **GeeksforGeeks**, and **LeetCode** directly to GitHub.
-
-👉 **Repository:** https://github.com/kishanrajput23/CodeHub-Sync
 
 ---
 
