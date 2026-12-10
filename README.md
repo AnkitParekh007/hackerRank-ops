@@ -1,15 +1,14 @@
 <h1 align="center">🚀 HackerRank Solutions</h1>
 
 <p align="center">
-  A curated collection of my accepted <strong>HackerRank</strong> solutions, automatically synced to GitHub using the Chrome extension <strong>CodeHub Sync</strong>.
+  A curated collection of my accepted <strong>HackerRank</strong> solutions.
 </p>
 
 <p align="center">
-  <a href="https://www.hackerrank.com/">
+  <a href="https://www.hackerrank.com/profile/ankit77parekh">
     <img src="https://img.shields.io/badge/Platform-HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" />
   </a>
   <img src="https://img.shields.io/badge/Language-C++-00599C?style=for-the-badge&logo=cplusplus" alt="Language" />
-  <img src="https://img.shields.io/badge/Automation-CodeHub%20Sync-success?style=for-the-badge" alt="Automation" />
 </p>
 
 <p align="center">
@@ -26,8 +25,6 @@
 ## 📖 About
 
 This repository contains my accepted solutions to **HackerRank** coding challenges.
-
-Every solution is **automatically committed** using the Chrome extension **CodeHub Sync**, making this repository a continuously updated archive of my programming practice and problem-solving journey.
 
 ---
 
@@ -71,49 +68,21 @@ Each problem directory contains:
 
 ---
 
-## ⚙️ Automation Workflow
+## Publish an accepted solution
 
-```text
-Solve Challenge on HackerRank
-            │
-            ▼
-Accepted Submission
-            │
-            ▼
-CodeHub Sync Chrome Extension
-            │
-            ▼
-Extracts:
-• Challenge Title
-• Description
-• Difficulty
-• Domain
-• Accepted Code
-            │
-            ▼
-Creates Folder Structure
-            │
-            ▼
-Commits & Pushes to GitHub
+After HackerRank accepts your solution, publish the local source file using the shared command.
+
+```sh
+publish-solution hackerrank solve-me-first ~/practice/solve-me-first.cpp --track Algorithms --domain Warmup
 ```
 
-No manual uploads required.
-
----
-
-## 🛠️ Tech Stack
-
-- JavaScript
-- Chrome Extension APIs
-- GitHub REST API
-- HackerRank
-- Git
+Use the existing folder names and add `--dry-run` to preview the destination. [Installation and usage](https://github.com/AnkitParekh007/leetcode-ops#publish-an-accepted-solution).
 
 ---
 
 ## ✨ Features
 
-- ✅ Automatic GitHub synchronization
+- ✅ Publish through Git after acceptance
 - ✅ Organized domain-wise repository
 - ✅ Problem description included
 - ✅ Accepted solutions only
@@ -146,7 +115,5 @@ This repository helps me:
 <div align="center">
 
 ⭐ If you found this repository useful, consider giving it a star!
-
-Made with ❤️ using **CodeHub Sync**
 
 </div>
