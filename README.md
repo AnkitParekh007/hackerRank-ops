@@ -1,117 +1,47 @@
-<h1 align="center">🚀 HackerRank Solutions</h1>
+<div align="center">
 
-<p align="center">
-  A curated collection of my accepted <strong>HackerRank</strong> solutions.
-</p>
+# HackerRank Solutions
 
-<p align="center">
-  <a href="https://www.hackerrank.com/profile/ankit77parekh">
-    <img src="https://img.shields.io/badge/Platform-HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" />
-  </a>
-  <img src="https://img.shields.io/badge/Language-C++-00599C?style=for-the-badge&logo=cplusplus" alt="Language" />
-</p>
+Accepted solutions from my HackerRank practice, organized by track and domain.
 
-<p align="center">
-  <img src="https://img.shields.io/github/repo-size/AnkitParekh007/hackerRank-ops?style=flat-square" alt="Repo Size" />
-  <img src="https://img.shields.io/github/last-commit/AnkitParekh007/hackerRank-ops?style=flat-square" alt="Last Commit" />
-  <img src="https://img.shields.io/github/stars/AnkitParekh007/hackerRank-ops?style=flat-square" alt="Stars" />
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=AnkitParekh007.hackerRank-ops" alt="Visitors" />
-</p>
+[![HackerRank](https://img.shields.io/badge/HackerRank-Profile-00EA64?logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/ankit77parekh)
+![Languages](https://img.shields.io/badge/Languages-C%2B%2B%20%7C%20Python-3776AB?logo=python&logoColor=white)
+![Accepted solutions](https://img.shields.io/badge/Archive-Accepted%20solutions-00A859)
+
+</div>
 
 ---
 
-## 📖 About
+## About
 
-This repository contains my accepted solutions to **HackerRank** coding challenges.
+This repository is a searchable archive of my accepted HackerRank challenge solutions. Each challenge folder includes its solution and a short README with the problem details.
 
----
+## Browse solutions
 
-## 📂 Repository Structure
-
-Problems are organized based on their **primary programming domain**.
+Problems are organized by track and domain.
 
 ```text
 Algorithms/
-│
-├── Warmup/
-│   ├── Solve Me First/
-│   │   ├── README.md
-│   │   └── solution.cpp
-│   │
-│   └── Simple Array Sum/
-│       ├── README.md
-│       └── solution.cpp
-│
 ├── Implementation/
-│   ├── Grading Students/
-│   │   ├── README.md
-│   │   └── solution.cpp
-│
-├── Strings/
-│   ├── Pangrams/
-│   │   ├── README.md
-│   │   └── solution.cpp
-│
-└── Sorting/
-    ├── Bubble Sort/
-    │   ├── README.md
-    │   └── solution.cpp
+│   └── problem-name/
+│       ├── README.md
+│       └── problem-name.py
+└── Warmup/
+    └── problem-name/
 ```
 
-Each problem directory contains:
+## Publish a solution
 
-- 📄 Problem description
-- 💻 Accepted solution
-- 🏷️ Problem metadata
-
----
-
-## Publish an accepted solution
-
-After HackerRank accepts your solution, publish the local source file using the shared command.
+After HackerRank accepts a solution, publish the local source file with `publish-solution`.
 
 ```sh
-publish-solution hackerrank solve-me-first ~/practice/solve-me-first.cpp --track Algorithms --domain Warmup
+publish-solution hackerrank solve-me-first ~/practice/solve-me-first.cpp \
+  --track Algorithms --domain Warmup
 ```
 
-Use the existing folder names and add `--dry-run` to preview the destination. [Installation and usage](https://github.com/AnkitParekh007/leetcode-ops#publish-an-accepted-solution).
+Use existing track and domain folder names. Add `--dry-run` to preview the destination. See the [LeetCode repository guide](https://github.com/AnkitParekh007/leetcode-ops#publish-an-accepted-solution) for setup and shared command options.
 
----
+## Profiles
 
-## ✨ Features
-
-- ✅ Publish through Git after acceptance
-- ✅ Organized domain-wise repository
-- ✅ Problem description included
-- ✅ Accepted solutions only
-- ✅ Clean folder hierarchy
-- ✅ Continuous updates
-
----
-
-## 🎯 Purpose
-
-This repository helps me:
-
-- Track my programming journey
-- Maintain consistency
-- Build a searchable solution archive
-- Prepare for coding interviews
-- Showcase problem-solving skills
-
----
-
-## 🙋‍♂️ Author
-
-**Ankit Parekh**
-
-- GitHub: [https://github.com/AnkitParekh007](https://github.com/AnkitParekh007)
-- LeetCode: [https://leetcode.com/u/ankit77parekh/](https://leetcode.com/u/ankit77parekh/)
-
----
-
-<div align="center">
-
-⭐ If you found this repository useful, consider giving it a star!
-
-</div>
+- [HackerRank](https://www.hackerrank.com/profile/ankit77parekh)
+- [GitHub](https://github.com/AnkitParekh007)
