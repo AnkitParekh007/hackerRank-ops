@@ -18,8 +18,6 @@
   <img src="https://visitor-badge.laobi.icu/badge?page_id=AnkitParekh007.hackerRank-ops" alt="Visitors" />
 </p>
 
-<img width="1536" height="1024" alt="HackerRank" src="https://github.com/user-attachments/assets/739c291c-64c9-4361-9ce0-7b99ec724e00" />
-
 ---
 
 ## 📖 About
